@@ -1,3 +1,10 @@
+wb-mqtt-db-cli (1.5.2) stable; urgency=medium
+
+  * Fix shell completions being overridden by completions of other tools
+    loaded in the same shell (use a unique shtab function prefix)
+
+ -- Nikolay Korotkiy <nikolay.korotkiy@wirenboard.com>  Tue, 01 Dec 2026 11:18:49 +0400
+
 wb-mqtt-db-cli (1.5.1) stable; urgency=medium
 
   * Add fish/zsh completions
