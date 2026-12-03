@@ -7,16 +7,16 @@
 
 
 
-_shtab_wbci_option_strings=(--help -b --broker --from --to --time-format --limit --interval -a --auto-interval --max-records --decimal-places -d --delimiter -o --output-fname --timeout)
+_shtab_wb_mqtt_db_cli_option_strings=(--help -b --broker --from --to --time-format --limit --interval -a --auto-interval --max-records --decimal-places -d --delimiter -o --output-fname --timeout)
 
 
 
 
 
-_shtab_wbci_pos_0_nargs=+
-_shtab_wbci___help_nargs=0
-_shtab_wbci__a_nargs=0
-_shtab_wbci___auto_interval_nargs=0
+_shtab_wb_mqtt_db_cli_pos_0_nargs=+
+_shtab_wb_mqtt_db_cli___help_nargs=0
+_shtab_wb_mqtt_db_cli__a_nargs=0
+_shtab_wb_mqtt_db_cli___auto_interval_nargs=0
 
 
 # $1=COMP_WORDS[1]
@@ -78,7 +78,7 @@ _set_new_action() {
 #     hello="world"
 #     x="hello"
 #     ${!x} -> ${hello} -> "world"
-_shtab_wbci() {
+_shtab_wb_mqtt_db_cli() {
   local completing_word="${COMP_WORDS[COMP_CWORD]}"
   local previous_word="${COMP_WORDS[COMP_CWORD-1]}"
   local completed_positional_actions
@@ -92,7 +92,7 @@ _shtab_wbci() {
   local sub_parsers
   COMPREPLY=()
 
-  local prefix=_shtab_wbci
+  local prefix=_shtab_wb_mqtt_db_cli
   local word_index=0
   local pos_only=0 # "--" delimiter not encountered yet
   _set_parser_defaults
@@ -163,4 +163,4 @@ _shtab_wbci() {
   return 0
 }
 
-complete -F _shtab_wbci wb-mqtt-db-cli
+complete -F _shtab_wb_mqtt_db_cli wb-mqtt-db-cli
